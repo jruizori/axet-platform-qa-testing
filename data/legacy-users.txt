@@ -1,0 +1,1 @@
+Archivo temporal ficticio para probar el renombrado durante la preparación QA.

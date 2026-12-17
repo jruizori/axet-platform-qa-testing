@@ -1,0 +1,4 @@
+features:
+  userValidation: true
+  productManagement: true
+  orderManagement: true
