@@ -1,0 +1,6 @@
+{
+  "environment": "qa",
+  "currency": "EUR",
+  "paginationLimit": 20,
+  "allowFixtureReset": true
+}
